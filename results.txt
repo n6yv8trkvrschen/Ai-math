@@ -1,0 +1,5 @@
+001: k=1..35; minimum absolute gap = 5
+001: k=36; gap = 0; see proof for k>=37
+002: suffix-screen survivors for 0..1000000 = [0, 2, 4, 5, 7, 9, 10, 12, 16]
+002: all 990000 exponents in 10001..1000000 excluded
+002: SHA256 of exclusion witnesses = 650a4885333c8222c9b65f24d151f0a23ce2f8983fadddc6c0a262a0278059ae
